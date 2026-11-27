@@ -1,4 +1,4 @@
-# NodeMCU – Blinkprogram (`nodemcu-01`)
+# NodeMCU (ESP8266) – Blinkprogram
 
 ## Översikt
 Detta repository visar hur du får den inbyggda lysdioden (LED) på en NodeMCU att blinka. Målet är att verifiera att utvecklingsmiljön fungerar och förstå grundläggande hårdvarustyrning utan krångel.
