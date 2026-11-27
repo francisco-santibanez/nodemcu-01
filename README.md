@@ -5,7 +5,6 @@ Detta repository visar hur du får den inbyggda lysdioden (LED) på en NodeMCU a
 
 * **Exempelkod:** [`blink.ino`](./blink.ino)
 
-*(Tips: Lägg gärna in en bild på din inkopplade NodeMCU här med koden `![NodeMCU Blink](./bildnamn.jpg)`)*
 
 ---
 
