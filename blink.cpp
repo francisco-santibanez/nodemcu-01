@@ -1,10 +1,4 @@
-#include <Arduino.h>
-
 // Körs en gång vid uppstart
-#ifndef LED_BUILTIN
-#define LED_BUILTIN 2  // Inbyggd LED på vanliga ESP8266-kort (GPIO2)
-#endif
-
 void setup() {
   pinMode(LED_BUILTIN, OUTPUT);     // Gör det inbyggda LED-stiftet redo att skicka signaler
 }
