@@ -32,6 +32,17 @@ pinMode(LED_BUILTIN, OUTPUT);
 * `OUTPUT` ställer in stiftet som en utgång som kan skicka spänning.
 
 ---
+## Namnkonvention i C++ (camelCase)
+I C++ och Arduino-kod används ofta camelCase för variabler och egna funktioner: första ordet skrivs med liten bokstav och efterföljande ord börjar med stor bokstav utan mellanslag.
+
+* Variabler: `ledPin`, `blinkDelayMs`
+
+* Egna funktioner: `toggleLed()`
+
+* Inbyggda funktioner: `pinMode()`, `digitalWrite()`
+
+* Konstanter i kod: skrivs ofta i VERSALER, t.ex. `OUTPUT`, `HIGH`, `LOW`.
+---
 
 ## Kod med förklaringar
 
